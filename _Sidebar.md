@@ -1,6 +1,6 @@
 #Table of Contents
 <ol start="1">
-  <li><strong>Genomics @ WBC</strong></li>
+  <li><strong>Genomics @ Lincoln</strong></li>
   <ol start="i">
     <li>[[Welcome|Welcome]]</li>
     <li>[[Data Source|Data Source]]</li>
