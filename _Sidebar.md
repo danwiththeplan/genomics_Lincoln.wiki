@@ -9,6 +9,7 @@
     <li>[[Assembly|Assembly]]</li>
     <li>[[Annotation|Annotation]]</li>
     <li>[[Genome QA and viewing | Genome QA and viewing]]</li>
+    <li>[[Demo: PacBio + Illumina| Demo: PacBio + Illumina]]</li>
   </ol>
   <li><strong>Appendix</strong></li>
   <ol start="2">  
