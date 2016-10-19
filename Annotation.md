@@ -12,6 +12,11 @@ We can examine Augustus and it's options by running:
 ```
 augustus
 ```
+Remember, if you want outputs to scroll down so that you can read them, pipe to 'less':
+```
+augustus|less
+```
+
 Note that it is possible to integrate RNAseq, protein, or splice site data into gene predictions using __hints__. Hints are how Augustus handles extrinsic information. For more information, see [here](http://augustus.gobics.de/binaries/README.TXT). In short, hints are provided as gff files, which show the location and type of the extrinsic information. From the readme: 
 
 ```
