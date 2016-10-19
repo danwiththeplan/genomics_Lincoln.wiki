@@ -100,7 +100,7 @@ NODE_1_length_63490_cov_42.979225       AUGUSTUS        start_codon     3515    
 - Are there alternative transcripts? Can you find a predicted gene with alternative transcripts?
 
 You'll also notice that the DNA and protein sequence are included, not as part of the gff format, but behind comments.
-We can run the bundled script `getAnnoFasta.pl` to extract these into fasta format.
+Many programs like augustus come with scripts that are useful for handling the outputs. For example, we can run the bundled script `getAnnoFasta.pl` to extract these into fasta format.
 
 ```
 /home/user/augustus-3.2.2/scripts/getAnnoFasta.pl annotation/Vp_augustus.gff3
