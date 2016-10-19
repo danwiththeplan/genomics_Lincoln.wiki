@@ -56,7 +56,9 @@ igv -g $DNAWORKING/assembly/contigs.fa $DNAWORKING/mapping/PE310.bam,$DNAWORKING
 ```
 
 Let's examine the product of our work for a while!
+
 >Gene predictions in IGV are squashed and don't show alternative transcripts unless you unsquash. To do this, right click on the top half of the track and change the setting from "Collapsed" to "Squished" or "Expanded".
+
  - Can you find any predicted genes with lots of predicted isoforms?
  - Can you find pairs of reads from the 3 libraries, that are mapping the correct distance apart?
 
