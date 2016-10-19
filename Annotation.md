@@ -118,5 +118,6 @@ You'll see both the amino acid and coding sequence have been extracted as fasta 
 To examine them using a text editor:
 ```
 gedit annotation/Vp_augustus3.codingseq &
+gedit annotation/Vp_augustus3.aa &
 ```
 >Notice the __&__ symbol: this runs the process in the background, so the terminal is available for use straight away.
