@@ -37,7 +37,7 @@ done
 
 ```
 
-Let's examine the outputs. (If the terminal hangs after opening windows, remember that you can use CNTRL-C to stop any program.
+Let's examine the outputs. (If the terminal hangs after opening windows, remember that you can use CNTRL-C to stop any program).
 
 ```
 gnome-open trimmed
