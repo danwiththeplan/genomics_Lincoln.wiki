@@ -99,6 +99,13 @@ NODE_1_length_63490_cov_42.979225       AUGUSTUS        start_codon     3515    
 - This is the record for a single gene. How many exons does it have?
 - Are there alternative transcripts? Can you find a predicted gene with alternative transcripts?
 
+Note that you can also examine the .gff file using the built in spreadsheet:
+
+```
+libreoffice --calc annotation/Vp_augustus.gff3
+```
+(Hover over the top left corner to see the "close" button).
+
 You'll also notice that the DNA and protein sequence are included, not as part of the gff format, but behind comments.
 Many programs like augustus come with scripts that are useful for handling the outputs. For example, we can run the bundled script `getAnnoFasta.pl` to extract these into fasta format.
 
