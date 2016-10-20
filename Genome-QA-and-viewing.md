@@ -88,3 +88,30 @@ Let's examine the outputs of REAPR.
 ```
 gnome-open reapr
 ```
+
+---
+We can also use [BUSCO](http://busco.ezlab.org/) to assess how complete our set of genes or our genome is.
+
+> BUSCO provides measures for quantitative assessment of genome assembly, gene set, and transcriptome completeness based on evolutionarily informed expectations of gene content from near-universal single-copy orthologs selected from OrthoDB. 
+
+BUSCO requires two inputs: a genome, gene set, or transcriptome, and a set of expected near-universal single-copy orthologs. The database for fungi has been downloaded (it's in '/home/user/fungi').
+
+# Go back to our working directory
+cd $DNAWORKING
+
+# Run BUSCO on the protein translations of our gene predictions. This is running in "Gene set" mode.
+python ~/BUSCO_v1.22/BUSCO_v1.22.py -o busco_genes -in annotation/Vp_augustus3.aa -l ~/fungi -m OGS
+
+# Let's examine the outputs: first, the summary, then the list of genes. 
+# Short summary
+cat run_busco_genes/short_summary_busco_genes
+# List of genes (remember q to quit)
+cat run_busco_genes/full_table_busco_genes |less
+
+
+## If we wanted to assess the entire "genome" we could use the following code. However, this takes a lot of time and requires installation of BLAST, so we can't do this today.
+# Make an output directory
+#mkdir -p busco_genome
+#python ~/BUSCO_v1.22/BUSCO_v1.22.py -o busco_genes -in annotation/Vp_augustus3.aa -l ~/fungi -m OGS
+```
+
