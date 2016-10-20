@@ -97,6 +97,7 @@ We can also use [BUSCO](http://busco.ezlab.org/) to assess how complete our set 
 
 BUSCO requires two inputs: a genome, gene set, or transcriptome, and a set of expected near-universal single-copy orthologs. The database for fungi has been downloaded (it's in '/home/user/fungi').
 
+```
 # Go back to our working directory
 cd $DNAWORKING
 
